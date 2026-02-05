@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:id="@+id/toast_root">
+
+    <TextView
+        android:id="@+id/toast_text"
+        android:layout_width="324dp"
+        android:layout_height="63dp"
+        android:background="@drawable/popup"
+        android:padding="16dp"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>
